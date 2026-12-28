@@ -9,7 +9,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
 
-const widgetHtml = readFileSync(new URL("./public/drao-widget.html", import.meta.url), "utf8");
+const widgetHtml = readFileSync(new URL("./drao-widget.html", import.meta.url), "utf8");
 const RESOURCE_URI = "ui://drao/dashboard.html";
 const categories = [
   "fotografia", "edicao de imagem", "design", "identidade visual", "video",
